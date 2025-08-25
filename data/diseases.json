@@ -1,0 +1,197 @@
+{
+  "Tomato Early Blight": {
+    "description": "A fungal disease that causes dark brown spots with concentric rings on tomato leaves, leading to yellowing and defoliation.",
+    "remedies": [
+      "Apply copper-based fungicides every 7-10 days",
+      "Use organic neem oil spray in the evening",
+      "Remove affected leaves and destroy them",
+      "Improve air circulation around plants"
+    ],
+    "preventive_tips": [
+      "Avoid overhead watering",
+      "Maintain proper plant spacing",
+      "Rotate crops annually",
+      "Use disease-resistant varieties"
+    ]
+  },
+  "Potato Late Blight": {
+    "description": "A devastating disease caused by water mold that creates dark, water-soaked lesions on leaves and stems.",
+    "remedies": [
+      "Apply copper sulfate fungicide immediately",
+      "Remove and destroy infected plants",
+      "Use systemic fungicides like metalaxyl",
+      "Harvest tubers early if disease is severe"
+    ],
+    "preventive_tips": [
+      "Plant certified disease-free seed potatoes",
+      "Avoid planting in wet, cool conditions",
+      "Provide good drainage",
+      "Apply preventive fungicide sprays"
+    ]
+  },
+  "Rice Brown Spot": {
+    "description": "A fungal disease that appears as small brown spots on rice leaves, which can merge and cause leaf death.",
+    "remedies": [
+      "Apply propiconazole-based fungicides",
+      "Use resistant rice varieties",
+      "Spray copper oxychloride solution",
+      "Improve field drainage"
+    ],
+    "preventive_tips": [
+      "Maintain proper plant nutrition",
+      "Avoid dense planting",
+      "Use clean, certified seeds",
+      "Practice field sanitation"
+    ]
+  },
+  "Wheat Rust": {
+    "description": "A fungal disease that produces rust-colored pustules on wheat leaves and stems, reducing grain quality and yield.",
+    "remedies": [
+      "Apply triazole fungicides at early stages",
+      "Use rust-resistant wheat varieties",
+      "Spray with propiconazole or tebuconazole",
+      "Remove volunteer wheat plants"
+    ],
+    "preventive_tips": [
+      "Plant resistant varieties",
+      "Monitor weather conditions",
+      "Practice crop rotation",
+      "Apply preventive fungicide treatments"
+    ]
+  },
+  "Corn Northern Leaf Blight": {
+    "description": "A fungal disease that causes elongated, grayish-green lesions on corn leaves, reducing photosynthesis.",
+    "remedies": [
+      "Apply azoxystrobin-based fungicides",
+      "Use hybrid varieties with resistance",
+      "Spray mancozeb or chlorothalonil",
+      "Remove crop residue after harvest"
+    ],
+    "preventive_tips": [
+      "Plant resistant hybrids",
+      "Practice crop rotation with non-host crops",
+      "Maintain proper plant density",
+      "Manage field moisture levels"
+    ]
+  },
+  "Apple Scab": {
+    "description": "A fungal disease that causes dark, scabby lesions on apple leaves and fruit, leading to defoliation and fruit cracking.",
+    "remedies": [
+      "Apply captan or mancozeb fungicides",
+      "Use lime sulfur during dormant season",
+      "Spray with myclobutanil or propiconazole",
+      "Remove fallen leaves and infected fruit"
+    ],
+    "preventive_tips": [
+      "Plant scab-resistant apple varieties",
+      "Improve air circulation in orchard",
+      "Apply dormant oil treatments",
+      "Practice proper pruning techniques"
+    ]
+  },
+  "Grape Downy Mildew": {
+    "description": "A disease that creates yellow, oily spots on grape leaves with white, downy growth on the undersides.",
+    "remedies": [
+      "Apply copper-based fungicides",
+      "Use systemic fungicides like metalaxyl",
+      "Spray with phosphorous acid compounds",
+      "Improve vineyard air circulation"
+    ],
+    "preventive_tips": [
+      "Plant resistant grape varieties",
+      "Maintain proper vine spacing",
+      "Avoid overhead irrigation",
+      "Monitor humidity levels closely"
+    ]
+  },
+  "Cotton Bacterial Blight": {
+    "description": "A bacterial disease that causes water-soaked lesions on cotton leaves, stems, and bolls, leading to yield losses.",
+    "remedies": [
+      "Apply copper-based bactericides",
+      "Use streptomycin sulfate spray",
+      "Remove and destroy infected plants",
+      "Improve field drainage"
+    ],
+    "preventive_tips": [
+      "Use disease-free cotton seeds",
+      "Avoid working in wet fields",
+      "Practice crop rotation",
+      "Maintain proper plant nutrition"
+    ]
+  },
+  "Tomato Late Blight": {
+    "description": "A devastating water mold disease that causes dark, water-soaked lesions on tomato leaves and fruit.",
+    "remedies": [
+      "Apply copper-based fungicides immediately",
+      "Remove infected plants completely",
+      "Use systemic fungicides like metalaxyl",
+      "Improve air circulation around plants"
+    ],
+    "preventive_tips": [
+      "Avoid overhead watering",
+      "Plant in well-draining soil",
+      "Use resistant tomato varieties",
+      "Apply preventive copper sprays"
+    ]
+  },
+  "Potato Early Blight": {
+    "description": "A fungal disease causing dark brown spots with concentric rings on potato leaves.",
+    "remedies": [
+      "Apply mancozeb or chlorothalonil",
+      "Remove infected foliage",
+      "Use copper-based fungicides",
+      "Improve plant nutrition"
+    ],
+    "preventive_tips": [
+      "Plant resistant varieties",
+      "Maintain proper spacing",
+      "Avoid overhead irrigation",
+      "Apply balanced fertilizer"
+    ]
+  },
+  "Rice Blast": {
+    "description": "A destructive fungal disease causing diamond-shaped lesions on rice leaves and neck.",
+    "remedies": [
+      "Apply tricyclazole fungicides",
+      "Use resistant rice varieties",
+      "Apply isoprothiolane sprays",
+      "Improve water management"
+    ],
+    "preventive_tips": [
+      "Use blast-resistant varieties",
+      "Avoid excessive nitrogen",
+      "Maintain proper water levels",
+      "Practice field sanitation"
+    ]
+  },
+  "Wheat Septoria": {
+    "description": "A fungal disease causing brown lesions with dark spots on wheat leaves.",
+    "remedies": [
+      "Apply propiconazole fungicides",
+      "Use resistant wheat varieties",
+      "Remove crop residue",
+      "Apply foliar fungicides"
+    ],
+    "preventive_tips": [
+      "Plant resistant cultivars",
+      "Rotate with non-host crops",
+      "Bury crop residue deeply",
+      "Monitor weather conditions"
+    ]
+  },
+  "Corn Southern Rust": {
+    "description": "A fungal disease producing orange pustules on corn leaves, reducing photosynthesis.",
+    "remedies": [
+      "Apply triazole fungicides",
+      "Use resistant corn hybrids",
+      "Apply strobilurin fungicides",
+      "Monitor weather conditions"
+    ],
+    "preventive_tips": [
+      "Plant resistant hybrids",
+      "Practice crop rotation",
+      "Monitor for early symptoms",
+      "Apply preventive treatments"
+    ]
+  }
+}

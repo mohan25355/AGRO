@@ -1,0 +1,113 @@
+{
+  "predictions": [
+    {
+      "id": "25d81880-49c3-4d76-9b34-9028e292d659",
+      "result": {
+        "disease": "Apple Scab",
+        "confidence": 0.92,
+        "health_score": 68,
+        "remedies": [
+          "Apply captan or mancozeb fungicides",
+          "Use lime sulfur during dormant season",
+          "Spray with myclobutanil or propiconazole",
+          "Remove fallen leaves and infected fruit"
+        ],
+        "preventive_tips": [
+          "Plant scab-resistant apple varieties",
+          "Improve air circulation in orchard",
+          "Apply dormant oil treatments",
+          "Practice proper pruning techniques"
+        ],
+        "description": "A fungal disease that causes dark, scabby lesions on apple leaves and fruit, leading to defoliation and fruit cracking.",
+        "timestamp": "2025-08-25T06:11:57.676719"
+      },
+      "timestamp": "2025-08-25T06:11:57.676798"
+    },
+    {
+      "id": "a94e0e76-ea51-4b65-9c48-33aeb3f3e621",
+      "result": {
+        "crop_type": "Rice",
+        "disease": "Rice Brown Spot",
+        "confidence": 0.85,
+        "health_score": 69,
+        "remedies": [
+          "Apply propiconazole-based fungicides",
+          "Use resistant rice varieties",
+          "Spray copper oxychloride solution",
+          "Improve field drainage"
+        ],
+        "preventive_tips": [
+          "Maintain proper plant nutrition",
+          "Avoid dense planting",
+          "Use clean, certified seeds",
+          "Practice field sanitation"
+        ],
+        "description": "A fungal disease that appears as small brown spots on rice leaves, which can merge and cause leaf death.",
+        "timestamp": "2025-08-25T06:52:35.550271"
+      },
+      "timestamp": "2025-08-25T06:52:35.550374"
+    },
+    {
+      "id": "9f82c754-6643-4429-9942-14deaf0d94ce",
+      "result": {
+        "crop_type": "Tomato",
+        "disease": "Tomato Late Blight",
+        "confidence": 0.87,
+        "health_score": 73,
+        "remedies": [
+          "Apply copper-based fungicides immediately",
+          "Remove infected plants completely",
+          "Use systemic fungicides like metalaxyl",
+          "Improve air circulation around plants"
+        ],
+        "preventive_tips": [
+          "Avoid overhead watering",
+          "Plant in well-draining soil",
+          "Use resistant tomato varieties",
+          "Apply preventive copper sprays"
+        ],
+        "description": "A devastating water mold disease that causes dark, water-soaked lesions on tomato leaves and fruit.",
+        "timestamp": "2025-08-25T06:54:05.537533"
+      },
+      "timestamp": "2025-08-25T06:54:05.537608"
+    }
+  ],
+  "community_posts": [
+    {
+      "id": "sample-post-1",
+      "title": "Best practices for organic pest control",
+      "content": "I've been experimenting with neem oil and companion planting for pest control. Has anyone tried similar methods? Would love to hear your experiences!",
+      "author": "FarmerJohn",
+      "timestamp": "2025-08-20T10:30:00Z",
+      "replies": [
+        {
+          "id": "reply-1",
+          "content": "Neem oil works great for me! I use it every two weeks during growing season.",
+          "author": "GreenThumb",
+          "timestamp": "2025-08-20T14:20:00Z"
+        },
+        {
+          "id": "reply-2",
+          "content": "Companion planting with marigolds has reduced my pest problems significantly.",
+          "author": "OrganicMary",
+          "timestamp": "2025-08-20T16:45:00Z"
+        }
+      ]
+    },
+    {
+      "id": "sample-post-2",
+      "title": "Dealing with tomato blight this season",
+      "content": "My tomato plants are showing signs of early blight. I've removed affected leaves but wondering about fungicide options. Any recommendations?",
+      "author": "TomatoGrower",
+      "timestamp": "2025-08-19T08:15:00Z",
+      "replies": [
+        {
+          "id": "reply-3",
+          "content": "Copper fungicides work well for early blight. Apply every 7-10 days.",
+          "author": "ExpertFarmer",
+          "timestamp": "2025-08-19T12:30:00Z"
+        }
+      ]
+    }
+  ]
+}

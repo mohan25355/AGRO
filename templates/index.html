@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CropDoc - AI Crop Disease Prediction</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="{{ url_for('static', filename='css/styles.css') }}" rel="stylesheet">
+</head>
+<body class="bg-green-50 min-h-screen">
+    <!-- Navigation -->
+    <nav class="bg-green-600 text-white shadow-lg">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-seedling text-2xl"></i>
+                    <h1 class="text-xl font-bold">CropDoc</h1>
+                </div>
+                <div class="flex space-x-4">
+                    <button onclick="showPage('upload')" class="nav-btn px-4 py-2 rounded hover:bg-green-700 transition-colors">
+                        <i class="fas fa-camera mr-2"></i>Scan Crop
+                    </button>
+                    <button onclick="showPage('dashboard')" class="nav-btn px-4 py-2 rounded hover:bg-green-700 transition-colors">
+                        <i class="fas fa-chart-bar mr-2"></i>Dashboard
+                    </button>
+                    <button onclick="showPage('community')" class="nav-btn px-4 py-2 rounded hover:bg-green-700 transition-colors">
+                        <i class="fas fa-users mr-2"></i>Community
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container mx-auto px-4 py-8">
+        <!-- Language Selector -->
+        <div class="mb-6 flex justify-end">
+            <select id="languageSelect" class="px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+                <option value="en">English</option>
+                <option value="hi">हिंदी (Hindi)</option>
+                <option value="es">Español</option>
+                <option value="fr">Français</option>
+                <option value="te">తెలుగు (Telugu)</option>
+                <option value="ta">தமிழ் (Tamil)</option>
+            </select>
+        </div>
+
+        <!-- Upload Page -->
+        <div id="uploadPage" class="page-content">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-4">AI-Powered Crop Disease Detection</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">Upload or capture an image of your crop leaves to get instant disease diagnosis, treatment recommendations, and preventive measures.</p>
+                </div>
+
+                <!-- Hero Image -->
+                <div class="mb-8 rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://pixabay.com/get/g8fcb0eb58196fe73ce42c3550db6b8c591a6998536d42cd4d6680ac2b6d0109cf5e1acb6883fa6e2de9014d6b09dd8a46adce391cbd20d3c147f85328b397698_1280.jpg" 
+                         alt="Farming Agriculture" class="w-full h-64 object-cover">
+                </div>
+
+                <!-- Upload Component -->
+                <div id="imageUploadComponent"></div>
+            </div>
+        </div>
+
+        <!-- Results Page -->
+        <div id="resultsPage" class="page-content hidden">
+            <div id="resultsComponent"></div>
+        </div>
+
+        <!-- Dashboard Page -->
+        <div id="dashboardPage" class="page-content hidden">
+            <div id="dashboardComponent"></div>
+        </div>
+
+        <!-- Community Page -->
+        <div id="communityPage" class="page-content hidden">
+            <div id="communityComponent"></div>
+        </div>
+    </div>
+
+    <!-- Loading Modal -->
+    <div id="loadingModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+        <div class="bg-white p-8 rounded-lg text-center">
+            <div class="animate-spin rounded-full h-16 w-16 border-b-2 border-green-600 mx-auto mb-4"></div>
+            <p class="text-gray-700">Analyzing your crop image...</p>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/utils/translate.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/utils/speech.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/components/ImageUpload.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/components/Results.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/components/Dashboard.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/components/Community.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
